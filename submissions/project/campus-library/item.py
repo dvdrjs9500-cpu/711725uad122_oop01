@@ -13,3 +13,11 @@ class Item(ABC):
     @abstractmethod
     def loan_days(self):
         pass
+
+    def __str__(self):
+        return self.describe()
+
+    def __eq__(self, other):
+        if type(self) is not type(other):
+            return NotImplemented
+        return self.title == other.title and self.author == other.author
