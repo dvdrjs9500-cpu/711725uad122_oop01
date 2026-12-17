@@ -20,3 +20,16 @@ class Member:
 
     def can_borrow(self):
         return len(self._books) < self.max_books
+
+    def borrow(self, book):
+        if self.can_borrow() and book.borrow():
+            self._books.append(book)
+            return True
+        return False
+
+    def give_back(self, book):
+        if book in self._books:
+            self._books.remove(book)
+            book.give_back()
+            return True
+        return False
