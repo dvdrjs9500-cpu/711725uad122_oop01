@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:39:10Z",
+  "generated_at": "2026-12-17T08:41:12Z",
   "installation_id": "a515dff4-fc5c-4b93-9f7c-1d6817f06a62",
   "integrity_flags": [],
-  "log_head_hash": "9b28ef1b0ba6f1a58a8c25307a310d13e3a0d4858b0ec01bcffbb97cccb93999",
-  "log_head_seq": 64,
-  "previous_commit": "2dd8d2e99cf846901140b423141137f0c74fce96",
-  "previous_snapshot_hash": "9a37c919d7d4c35ba159efabf0d612743c66aaed99396ac2db557dcce397ebc9",
+  "log_head_hash": "e5754f06edd5695c0cbe01ad9edd8ee230d32bb51afd9560695f3f24f42710cd",
+  "log_head_seq": 66,
+  "previous_commit": "cf65188c534287d40fc39af60816cee1d37c45e9",
+  "previous_snapshot_hash": "d9abdce01e3d6dd4f1eef511bcb40d7b692731b4287a217220c97149b7b173ad",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "362201d9-18f8-41cd-bfac-641de698c3d9",
+  "snapshot_id": "d584964d-fc3c-4c7a-b74e-058712542253",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -321,15 +321,21 @@
           },
           {
             "activity_id": "m3-fill-super",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m3-fix-super",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m3-is-a",
@@ -398,7 +404,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 2,
+        "activities_passed": 4,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m3-inheritance"
@@ -710,7 +716,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 173
+    "xp_total": 185
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -719,6 +725,7 @@
     "work/m2-encapsulation/m2-date.py",
     "work/m2-encapsulation/m2-fix-shared-list.py",
     "work/m2-encapsulation/m2-safe-account.py",
-    "work/m2-encapsulation/m2-temperature.py"
+    "work/m2-encapsulation/m2-temperature.py",
+    "work/m3-inheritance/m3-fix-super.py"
   ]
 }
