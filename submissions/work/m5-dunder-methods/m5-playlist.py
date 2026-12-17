@@ -19,7 +19,7 @@ class Playlist:
         return iter(self._songs)
 
     def __repr__(self):
-        return f"Playlist({self.name!r}, {self._songs!r})"
+        return f"Playlist({self.name!r}, {len(self)} songs)"
 
 
 p = Playlist("Chill")
